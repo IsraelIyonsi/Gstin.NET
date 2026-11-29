@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
@@ -11,7 +11,7 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
 
     <PackageId>Gstin.Net</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <Authors>Israel Iyonsi</Authors>
     <Description>Zero-dependency validator and decoder for India's 15-character GSTIN (Goods and Services Tax Identification Number): format, state code, embedded PAN, entity number and the mod-36 check character.</Description>
     <PackageTags>gstin;gst;india;tax-id;validation;pan;invoice;fintech;compliance</PackageTags>
